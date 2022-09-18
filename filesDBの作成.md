@@ -21,7 +21,7 @@ $$ LANGUAGE plpgsql;`
     updated_at timestamp without time zone DEFAULT CURRENT_TIMESTAMP NOT NULL
   );`
 
-トリガーの作成
+### トリガーの作成
 `CREATE TRIGGER trg_tests_updated_at BEFORE UPDATE ON files FOR EACH ROW EXECUTE PROCEDURE set_updated_at();`
 
 ![image](https://user-images.githubusercontent.com/74958006/190902687-7d390095-93b4-4ccb-907f-cead7f9c5729.png)
